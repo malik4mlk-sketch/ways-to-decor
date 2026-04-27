@@ -1,0 +1,12 @@
+{
+  "title": "InToStore",
+  "remainingCapacity": "19978",
+  "totalItems": "22",
+  "totalItemsAccuracy": "EXACT",
+  "timeInfo": {
+    "startMs": "1708165392000",
+    "endMs": "1710592718000",
+    "creationMs": "1708165389000",
+    "newestOperationTimeMs": "1710592718826"
+  }
+}
